@@ -1,3 +1,5 @@
+# RIAutomobility Wiki
+
 RIAutomobility 是 Minecraft 1.20.1 上的 Automobility Forge 附属模组。它提供内置车辆
 部件、多座位与自定义碰撞箱、车辆钥匙、Blockbench 模型与动画支持，以及在游戏内制作、
 预览和分享自定义车架、车轮、引擎的车辆导入台。
