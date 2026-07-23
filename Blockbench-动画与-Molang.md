@@ -1,6 +1,6 @@
 RIAutomobility 可以直接播放 `.bbmodel` 中的骨骼动画，并允许在关键帧的 X、Y、Z 数值中填写 Molang 表达式。借助项目提供的车辆查询量，同一个动画可以实时响应转向、车轮旋转、引擎、涡轮、Boost、乘客视角和车辆交互状态。
 
-[返回 Wiki 首页](Home.md) · [OBB 车辆交互盒](Vehicle-Interaction-Boxes.md)
+[返回 Wiki 首页](Home.md) · [OBB 车辆交互盒](OBB-车辆交互盒.md)
 
 > [!IMPORTANT]
 > RIAutomobility 实现的是面向 BB 动画的 **Molang 子集**，不是 Minecraft Bedrock 的完整 Molang 运行时。请只使用本文列出的语法、函数和查询量；未列出的 Bedrock 查询、动画控制器、脚本语句等均不受支持。
@@ -20,7 +20,7 @@ RIAutomobility 可以直接播放 `.bbmodel` 中的骨骼动画，并允许在�
 4. 保存 `.bbmodel`，再通过 RIAutomobility 的车辆导入台导入并导出车辆包。
 
 可以直接在 Blockbench 中打开示例工程
-[animated_frame_demo.bbmodel](../art/examples/animated_frame_demo.bbmodel)。
+[animated_frame_demo.bbmodel](examples/animated_frame_demo.bbmodel)。
 它是一个专门用于验证交互 Molang 的简化车架，并带有内嵌 PNG 纹理和
 `interaction_demo` 动画：
 
@@ -118,7 +118,7 @@ q.vehicle_interaction(0) * 70
 
 `query.vehicle_interaction_time(channel)` 在该通道从未被触发时为 `0`。执行新动作时
 计时归零；`pulse` 开始自动返回时会再次归零。完整的动作格式、权限与触发方式见
-[OBB 车辆交互盒](Vehicle-Interaction-Boxes.md)。
+[OBB 车辆交互盒](OBB-车辆交互盒.md)。
 
 ## 数值与布尔值
 

@@ -2,8 +2,8 @@
 对应的 Shift 组合，但不参与方块碰撞、实体推挤、车辆碰撞、碾压或伤害计算，
 也不会作为实体生成到世界中。
 
-[返回 Wiki 首页](Home.md) · [Blockbench 动画与 Molang](Blockbench-Animation-Molang.md) ·
-[车辆钥匙与多座位](Vehicle-Keys-and-Multi-Seat.md)
+[返回 Wiki 首页](Home.md) · [Blockbench 动画与 Molang](Blockbench-动画与-Molang.md) ·
+[车辆钥匙与多座位](车辆钥匙与多座位.md)
 
 ## 配置格式
 
@@ -260,7 +260,7 @@ Molang 动作修改通道状态，Blockbench 动画再通过
 预览频道状态会被清除，避免先前动作残留并干扰当前动画。
 
 需要测试模型时，可以导入
-[animated_frame_demo.bbmodel](../art/examples/animated_frame_demo.bbmodel)。
+[animated_frame_demo.bbmodel](examples/animated_frame_demo.bbmodel)。
 该示例分别使用 `0` 到 `4` 号频道演示车门、引擎盖、灯组、尾翼和脉冲按钮动画。
 
 ## 交互规则

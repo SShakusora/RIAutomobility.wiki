@@ -6,12 +6,12 @@ RIAutomobility 是 Minecraft 1.20.1 上的 Automobility Forge 附属模组。它
 
 ## 文档导航
 
-- [车辆导入台：制作、预览与导出](Vehicle-Import-Table.md)
-- [车辆钥匙与多座位](Vehicle-Keys-and-Multi-Seat.md)
-- [Blockbench 动画与 Molang](Blockbench-Animation-Molang.md)
-- [OBB 车辆交互盒](Vehicle-Interaction-Boxes.md)
-- [车包存储与多服务器同步](Car-Pack-Storage-and-Synchronization.md)
-- [项目 README 与安装说明](../README.md)
+- [车辆导入台：制作、预览与导出](车辆导入台.md)
+- [车辆钥匙与多座位](车辆钥匙与多座位.md)
+- [Blockbench 动画与 Molang](Blockbench-动画与-Molang.md)
+- [OBB 车辆交互盒](OBB-车辆交互盒.md)
+- [车包存储与多服务器同步](车包存储与多服务器同步.md)
+- [项目 README 与安装说明](https://github.com/SShakusora/RIAutomobility#readme)
 
 ## 兼容环境
 
@@ -62,4 +62,4 @@ RIAutomobility 是 Minecraft 1.20.1 上的 Automobility Forge 附属模组。它
 
 专用服务器可通过 `config/riautomobility-common.toml` 把权威 `.riauto` 目录指向一个
 共享位置；缓存仍保留在各实例自己的游戏目录。详见
-[车包存储与多服务器同步](Car-Pack-Storage-and-Synchronization.md)。
+[车包存储与多服务器同步](车包存储与多服务器同步.md)。
